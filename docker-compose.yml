@@ -1,0 +1,24 @@
+services:
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: adminpassword
+      POSTGRES_DB: validadordb
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  web:
+    build: ./app  
+    ports:
+      - "3000:3000"
+    depends_on:
+    - db
+    environment:
+      DB_USER: admin
+      DB_PASSWORD: adminpassword
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_NAME:  validadordb

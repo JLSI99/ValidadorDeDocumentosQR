@@ -1,0 +1,9 @@
+NOTA CRÍTICA PARA EL CELULAR:
+Los navegadores modernos (Chrome, Safari) bloquean el acceso a la cámara si no estás usando HTTPS (la única excepción es localhost).
+Para probarlo desde tu celular en tu misma red WiFi:
+
+Encuentra la IP local de tu computadora (ej. 192.168.1.15).
+
+Vas a necesitar usar un túnel como Ngrok (ngrok http 3000) o Localtonet en tu computadora para generar una URL segura temporal (https://tu-enlace.ngrok.io).
+
+Abre esa URL con https en tu celular y la cámara funcionará perfectamente. Puedes generar QRs en línea con los textos DOC-123, DOC-456 o DOC-789 para ver cómo reacciona.

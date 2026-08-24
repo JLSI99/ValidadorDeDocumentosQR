@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validador de Documentos QR</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/html5-qrcode"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Validador de Documentos</h1>
+        <p>Apunta tu cámara al código QR del documento.</p>
+        
+        <div id="reader" width="100%"></div>
+        
+        <div id="result-card" class="hidden">
+            <h2 id="result-status"></h2>
+            <p><strong>Propietario:</strong> <span id="result-name"></span></p>
+            <p><strong>ID Documento:</strong> <span id="result-id"></span></p>
+            <button onclick="reiniciarEscaner()">Escanear otro</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
